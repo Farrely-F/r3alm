@@ -47,7 +47,7 @@ export function HeroSection() {
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/5 border border-primary/10">
             <Sparkles className="w-4 h-4 text-primary" />
             <span className="text-sm font-medium">
-              Web3 Link-in-Bio Platform
+              Your Link. Your Value. Your Realm.
             </span>
           </div>
         </motion.div>
@@ -63,7 +63,7 @@ export function HeroSection() {
             Your{" "}
             <span className="relative inline-block">
               <span className="relative z-10 bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-                Web3 Identity
+                R3ALM
               </span>
               <motion.span
                 className="absolute bottom-2 left-0 right-0 h-3 bg-primary/20 -z-10"
@@ -73,7 +73,7 @@ export function HeroSection() {
               />
             </span>
             <br />
-            Monetized & Simplified
+            Your Personal Payment Gateway
           </h1>
         </motion.div>
 
@@ -84,8 +84,8 @@ export function HeroSection() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto"
         >
-          Create your link-in-bio, accept crypto payments, and build your Web3
-          presence. All in one place, powered by Aptos.
+          Connect your wallet, share your identity, and get paid directly — all
+          in one decentralized link. Powered by Base.
         </motion.p>
 
         {/* CTA Buttons */}

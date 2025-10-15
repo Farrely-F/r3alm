@@ -43,7 +43,7 @@ export function HomepageNavbar() {
               >
                 <Link2 className="w-6 h-6 text-primary" />
               </motion.div>
-              <span className="text-xl font-bold">Relynk</span>
+              <span className="text-xl font-bold">R3ALM</span>
             </Link>
 
             {/* Desktop Navigation */}

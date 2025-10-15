@@ -1,7 +1,5 @@
 "use client";
 
-import { useWallet } from "@aptos-labs/wallet-adapter-react";
-
 import {
   Card,
   CardContent,
@@ -13,6 +11,7 @@ import {
 import { WalletSelector } from "@/components/wallet-selector";
 import { cn } from "@/lib/utils";
 import { Skeleton } from "../ui/skeleton";
+import { useWalletClient } from "wagmi";
 
 export default function PageLayout({
   children,
@@ -23,7 +22,7 @@ export default function PageLayout({
   className?: string;
   needWallet?: boolean;
 }) {
-  const { connected, account, isLoading = true } = useWallet();
+  const { data: client, isLoading } = useWalletClient();
 
   if (isLoading) {
     return (
@@ -33,14 +32,14 @@ export default function PageLayout({
     );
   }
 
-  if (needWallet && (!connected || !account)) {
+  if (needWallet && !client) {
     return (
       <div className="w-full h-dvh flex items-center justify-center">
         <Card className="w-full max-w-md">
           <CardHeader>
             <CardTitle>Connect a Wallet</CardTitle>
             <CardDescription>
-              Connect your wallet to start using Relynk
+              Connect your wallet to start using R3ALM
             </CardDescription>
           </CardHeader>
           <CardContent></CardContent>

@@ -1,11 +1,11 @@
-# Relynk - Web3 Link-in-Bio Platform
+# R3ALM - Your Link. Your Value. Your Realm.
 
-A comprehensive link-in-bio platform built on Aptos blockchain, combining the simplicity of Linktree with Web3 monetization capabilities.
+A Web3 link-in-bio dApp built on Base blockchain that turns your profile into a personal payment gateway. Connect your wallet, share your identity, and get paid directly — all in one decentralized link.
 
 ## 🚀 Features
 
 - **Link-in-Bio Profile** - Create customizable profiles with unlimited links
-- **Payment Links** - Monetize content with USDC payments on Aptos
+- **Payment Links** - Monetize content with IDRX and USDC payments on Base
 - **Subscription Support** - Recurring billing for premium content
 - **Analytics Dashboard** - Track profile views and link clicks
 - **Custom Themes** - Personalize your profile with custom colors and gradients
@@ -24,7 +24,7 @@ A comprehensive link-in-bio platform built on Aptos blockchain, combining the si
 
 ```bash
 git clone <repository-url>
-cd relynk-aptos
+cd r3alm
 npm install
 ```
 
@@ -77,7 +77,8 @@ npm run build            # Build production application
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS 4
 - **UI Components**: Radix UI + shadcn/ui
-- **Blockchain**: Aptos (via @aptos-labs/ts-sdk)
+- **Blockchain**: Base (via wagmi + viem)
+- **Wallet**: RainbowKit
 - **Forms**: React Hook Form + Zod
 - **Animation**: Motion (Framer Motion)
 - **Icons**: Lucide React
@@ -150,7 +151,7 @@ feature/* (feature branches)
 ## 📁 Project Structure
 
 ```
-relynk-aptos/
+r3alm/
 ├── src/
 │   ├── app/                    # Next.js app router pages
 │   │   ├── [username]/         # Public profile pages
@@ -197,7 +198,7 @@ Create a `.env.local` file for local development:
 
 ```env
 # Add your environment variables here
-NEXT_PUBLIC_APTOS_NETWORK=testnet
+NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID=your_project_id
 # ... other variables
 ```
 
@@ -242,4 +243,4 @@ For issues and questions, please open a GitHub issue.
 
 ---
 
-Built with ❤️ using Next.js and Aptos
+Built with ❤️ using Next.js and Base

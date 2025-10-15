@@ -1,5 +1,17 @@
-import { AptosClient } from "aptos";
+import { createPublicClient, http } from "viem";
+import { base, baseSepolia } from "viem/chains";
 
-export const client = new AptosClient(
-  "https://fullnode.mainnet.aptoslabs.com/v1"
-);
+// Base mainnet client
+export const baseClient = createPublicClient({
+  chain: base,
+  transport: http(),
+});
+
+// Base Sepolia testnet client
+export const baseSepoliaClient = createPublicClient({
+  chain: baseSepolia,
+  transport: http(),
+});
+
+// Default to Base Sepolia testnet for development
+export const client = baseSepoliaClient;

@@ -34,7 +34,7 @@ export function Navbar() {
       >
         <div className="flex items-center gap-2">
           <Link />
-          <p className="text-2xl font-bold text-primary">Relynk</p>
+          <p className="text-2xl font-bold text-primary">R3ALM</p>
         </div>
         {!isScrolled && <WalletSelector />}
       </div>

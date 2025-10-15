@@ -126,7 +126,7 @@ export function ProfilePreview({
 
       {/* Footer */}
       <div className="mt-8 text-center">
-        <p className="text-xs opacity-60">Powered by Relynk</p>
+        <p className="text-xs opacity-60">Powered by R3ALM</p>
       </div>
     </div>
   );

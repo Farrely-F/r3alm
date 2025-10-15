@@ -6,8 +6,9 @@ import { WalletProvider } from "./WalletProvider";
 import { Toaster } from "@/components/ui/sonner";
 
 export const metadata: Metadata = {
-  title: "Relynk",
-  description: "Create. Share. Get Paid",
+  title: "R3ALM - Your Link. Your Value. Your Realm.",
+  description:
+    "R3ALM is a Web3 link-in-bio dApp that turns your profile into a personal payment gateway. Connect your wallet, share your identity, and get paid directly — all in one decentralized link.",
 };
 
 export default function RootLayout({

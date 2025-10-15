@@ -8,7 +8,7 @@ const steps = [
     icon: UserPlus,
     title: "Create Your Profile",
     description:
-      "Sign up with your wallet and create your unique Relynk profile in seconds.",
+      "Sign up with your wallet and create your unique R3ALM profile in seconds.",
     step: "01",
   },
   {
@@ -29,7 +29,7 @@ const steps = [
     icon: TrendingUp,
     title: "Grow & Earn",
     description:
-      "Share your Relynk profile and start earning. Track your growth with analytics.",
+      "Share your R3ALM profile and start earning. Track your growth with analytics.",
     step: "04",
   },
 ];

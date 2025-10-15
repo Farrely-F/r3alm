@@ -46,11 +46,11 @@ export function Footer() {
           <div className="col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
               <Link2 className="w-6 h-6 text-primary" />
-              <span className="text-xl font-bold">Relynk</span>
+              <span className="text-xl font-bold">R3ALM</span>
             </Link>
             <p className="text-sm text-muted-foreground mb-4 max-w-xs">
-              Your Web3 link-in-bio platform. Create, monetize, and grow your
-              digital presence.
+              Your link. Your value. Your realm. Turn your profile into a
+              personal payment gateway.
             </p>
             <div className="flex items-center gap-3">
               {socialLinks.map((social) => (
@@ -142,14 +142,13 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="pt-8 border-t flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Relynk. All rights reserved.
+            © {new Date().getFullYear()} R3ALM. All rights reserved.
           </p>
           <div className="flex items-center gap-2 text-sm text-muted-foreground">
             <span>Built on</span>
-            <span className="font-semibold text-foreground">Aptos</span>
+            <span className="font-semibold text-foreground">Base</span>
             <span>•</span>
-            <span>Powered by</span>
-            <span className="font-semibold text-foreground">USDC</span>
+            <span className="font-semibold text-foreground">IDRX & USDC</span>
           </div>
         </div>
       </div>

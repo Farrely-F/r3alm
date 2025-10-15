@@ -10,7 +10,7 @@ const stats = [
     value: 1000000,
     prefix: "$",
     suffix: "+",
-    label: "Processed in USDC",
+    label: "Processed in Crypto",
     duration: 3,
   },
   { value: 99.9, suffix: "%", label: "Uptime", duration: 2 },
@@ -90,7 +90,7 @@ export function StatsSection() {
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
             Join thousands of creators who are already monetizing their Web3
-            presence with Relynk.
+            presence with R3ALM.
           </p>
         </motion.div>
 
@@ -130,10 +130,10 @@ export function StatsSection() {
           className="mt-16 text-center"
         >
           <p className="text-sm text-muted-foreground mb-6">
-            Powered by Aptos blockchain
+            Powered by Base blockchain
           </p>
           <div className="flex items-center justify-center gap-8 flex-wrap">
-            {["Aptos", "USDC", "Web3", "Decentralized"].map((tech) => (
+            {["Base", "USDC & IDRX", "Web3", "Decentralized"].map((tech) => (
               <motion.div
                 key={tech}
                 className="px-6 py-3 rounded-full border bg-card"

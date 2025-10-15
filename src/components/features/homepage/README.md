@@ -1,6 +1,6 @@
 # Homepage Components
 
-Modern, animated homepage for Relynk built with Next.js 15 and Motion (Framer Motion).
+Modern, animated homepage for R3ALM built with Next.js 15 and Motion (Framer Motion).
 
 ## Components
 

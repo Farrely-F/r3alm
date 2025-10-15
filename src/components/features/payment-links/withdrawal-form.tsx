@@ -128,7 +128,7 @@ export function WithdrawalForm({
                       />
                     </FormControl>
                     <FormDescription>
-                      Enter your Aptos wallet address to receive USDC
+                      Enter your Base wallet address to receive USDC
                     </FormDescription>
                     <FormMessage />
                   </FormItem>
@@ -276,7 +276,7 @@ export function WithdrawalForm({
                         About Platform Fees
                       </h4>
                       <p className="text-sm text-blue-700 mb-3">
-                        Platform fees help us maintain and improve Relynk&apos;s
+                        Platform fees help us maintain and improve R3ALM&apos;s
                         services, including:
                       </p>
                       <ul className="text-sm text-blue-700 space-y-1 list-disc list-inside">

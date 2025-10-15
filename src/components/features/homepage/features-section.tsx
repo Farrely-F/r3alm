@@ -31,7 +31,7 @@ const coreFeatures = [
     icon: DollarSign,
     title: "Payment Links",
     description:
-      "Accept USDC payments with custom payment links. Perfect for selling digital products, services, or accepting donations.",
+      "Accept IDRX and USDC payments with custom payment links. Perfect for selling digital products, services, or accepting donations.",
     color: "from-green-500/20 to-green-600/20",
     iconColor: "text-green-600",
     preview: "payment-links",
@@ -76,7 +76,7 @@ const additionalFeatures = [
     icon: Shield,
     title: "Secure & Trustless",
     description:
-      "Built on Aptos blockchain. Your funds are secure with non-custodial wallet integration.",
+      "Built on Base blockchain. Your funds are secure with non-custodial wallet integration.",
     color: "from-red-500/20 to-red-600/20",
     iconColor: "text-red-600",
   },
@@ -84,7 +84,7 @@ const additionalFeatures = [
     icon: Zap,
     title: "Lightning Fast",
     description:
-      "Instant transactions with low fees. Powered by Aptos for the best Web3 experience.",
+      "Instant transactions with low fees. Powered by Base for the best Web3 experience.",
     color: "from-yellow-500/20 to-yellow-600/20",
     iconColor: "text-yellow-600",
   },
@@ -302,7 +302,7 @@ export function FeaturesSection() {
                     <span className="text-sm font-medium">Web3 Native</span>
                   </div>
                   <div className="px-4 py-2 rounded-full bg-primary/5 border border-primary/10">
-                    <span className="text-sm font-medium">USDC Payments</span>
+                    <span className="text-sm font-medium">IDRX & USDC</span>
                   </div>
                 </div>
               </div>

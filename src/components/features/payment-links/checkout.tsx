@@ -388,7 +388,7 @@ export default function Checkout({
               Complete Payment
             </CardTitle>
             <CardDescription>
-              Secure payment powered by Aptos blockchain
+              Secure payment powered by Base blockchain
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">
@@ -398,7 +398,7 @@ export default function Checkout({
               <div className="flex gap-2">
                 <Input
                   id="wallet"
-                  placeholder="Connect your Aptos wallet"
+                  placeholder="Connect your Base wallet"
                   value={walletAddress}
                   onChange={(e) => setWalletAddress(e.target.value)}
                   className="flex-1"
@@ -456,7 +456,7 @@ export default function Checkout({
             <Alert>
               <Shield className="h-4 w-4" />
               <AlertDescription className="text-xs">
-                Secure payment powered by Aptos blockchain. Your transaction is
+                Secure payment powered by Base blockchain. Your transaction is
                 protected by cryptographic security.
               </AlertDescription>
             </Alert>
@@ -465,7 +465,7 @@ export default function Checkout({
               <p className="text-xs text-muted-foreground">
                 Powered by{" "}
                 <Link href="/" className="underline hover:no-underline">
-                  Relynk
+                  R3ALM
                 </Link>
               </p>
             </div>

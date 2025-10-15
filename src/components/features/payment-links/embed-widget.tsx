@@ -229,7 +229,7 @@ export function EmbedWidget({ paymentLink, username }: EmbedWidgetProps) {
                 color: widgetStyle.theme === "light" ? "#666666" : "#cccccc",
               }}
             >
-              Powered by Relynk
+              Powered by R3ALM
             </p>
           )}
         </div>
@@ -425,7 +425,7 @@ export function EmbedWidget({ paymentLink, username }: EmbedWidgetProps) {
 
                     <div className="flex items-center justify-between">
                       <Label htmlFor="showPoweredBy">
-                        Show &quot;Powered by Relynk&quot;
+                        Show &quot;Powered by R3ALM&quot;
                       </Label>
                       <Switch
                         checked={widgetStyle.showPoweredBy}

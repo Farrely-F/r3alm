@@ -142,7 +142,7 @@ export default function UserProfile({ username }: { username: string }) {
     if (navigator.share) {
       try {
         await navigator.share({
-          title: `${profile?.displayName} - Relynk Profile`,
+          title: `${profile?.displayName} - R3ALM Profile`,
           text: profile?.bio,
           url: url,
         });
@@ -213,7 +213,7 @@ export default function UserProfile({ username }: { username: string }) {
             className="bg-white/20 backdrop-blur-sm border-white/30 text-white"
           >
             <Heart className="w-3 h-3 mr-1" />
-            Powered by Relynk
+            Powered by R3ALM
           </Badge>
         </div>
         <Button

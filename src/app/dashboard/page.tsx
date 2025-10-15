@@ -11,19 +11,19 @@ export default function DashboardPage() {
       <DashboardLayout>
         <div>
           <p>Welcome , </p>
-          <h1 className="text-xl font-medium">Get started with Relynk</h1>
+          <h1 className="text-xl font-medium">Get started with R3ALM</h1>
         </div>
         <div className="w-full p-4 bg-secondary text-primary rounded-md min-h-10">
           <p>
-            Relynk is a Web3-native monetization tool that lets creators,
-            freelancers, and digital hustlers create payment links, sell digital
-            products, and unlock content access — all without relying on Web2
-            platforms or centralized gatekeepers.
+            R3ALM is a Web3 link-in-bio dApp that turns your profile into a
+            personal payment gateway. Connect your wallet, share your identity,
+            and get paid directly — all in one decentralized link. Built on Base
+            blockchain with IDRX and USDC support.
           </p>
         </div>
         <div className="my-8">
           <h2 className="text-xl font-medium">Before you start,</h2>
-          <p>here are a few things you can do in relynk:</p>
+          <p>here are a few things you can do in R3ALM:</p>
           <ul className="list-disc pl-4">
             <li>Setup your profile</li>
             <li>Create your first payment link</li>

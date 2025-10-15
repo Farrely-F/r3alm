@@ -83,7 +83,7 @@ export function CTASection() {
               className="text-xl text-muted-foreground max-w-2xl mx-auto"
             >
               Join thousands of creators who are already monetizing their
-              presence with Relynk. Get started in minutes.
+              presence with R3ALM. Get started in minutes.
             </motion.p>
 
             {/* CTA Button */}
@@ -95,7 +95,7 @@ export function CTASection() {
             >
               <Button asChild size="lg" className="group">
                 <Link href="/dashboard">
-                  Create Your Relynk
+                  Create Your R3ALM
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </Button>
